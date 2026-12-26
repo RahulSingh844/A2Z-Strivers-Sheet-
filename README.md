@@ -23,6 +23,7 @@ To improve problem-solving skills and prepare for coding interviews.
 |  |
 | ------- |
 | [0040-combination-sum-ii](https://github.com/RahulSingh844/A2Z-Strivers-Sheet-/tree/master/0040-combination-sum-ii) |
+| [3842-toggle-light-bulbs](https://github.com/RahulSingh844/A2Z-Strivers-Sheet-/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
 |  |
 | ------- |
@@ -35,4 +36,16 @@ To improve problem-solving skills and prepare for coding interviews.
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/RahulSingh844/A2Z-Strivers-Sheet-/tree/master/0050-powx-n) |
+## Hash Table
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/RahulSingh844/A2Z-Strivers-Sheet-/tree/master/3842-toggle-light-bulbs) |
+## Sorting
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/RahulSingh844/A2Z-Strivers-Sheet-/tree/master/3842-toggle-light-bulbs) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/RahulSingh844/A2Z-Strivers-Sheet-/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->

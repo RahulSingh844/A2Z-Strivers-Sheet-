@@ -24,6 +24,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | ------- |
 | [0039-combination-sum](https://github.com/RahulSingh844/A2Z-Strivers-Sheet-/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/RahulSingh844/A2Z-Strivers-Sheet-/tree/master/0040-combination-sum-ii) |
+| [0219-contains-duplicate-ii](https://github.com/RahulSingh844/A2Z-Strivers-Sheet-/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/RahulSingh844/A2Z-Strivers-Sheet-/tree/master/0283-move-zeroes) |
 | [3842-toggle-light-bulbs](https://github.com/RahulSingh844/A2Z-Strivers-Sheet-/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
@@ -42,6 +43,7 @@ To improve problem-solving skills and prepare for coding interviews.
 ## Hash Table
 |  |
 | ------- |
+| [0219-contains-duplicate-ii](https://github.com/RahulSingh844/A2Z-Strivers-Sheet-/tree/master/0219-contains-duplicate-ii) |
 | [3842-toggle-light-bulbs](https://github.com/RahulSingh844/A2Z-Strivers-Sheet-/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
@@ -55,4 +57,8 @@ To improve problem-solving skills and prepare for coding interviews.
 |  |
 | ------- |
 | [0283-move-zeroes](https://github.com/RahulSingh844/A2Z-Strivers-Sheet-/tree/master/0283-move-zeroes) |
+## Sliding Window
+|  |
+| ------- |
+| [0219-contains-duplicate-ii](https://github.com/RahulSingh844/A2Z-Strivers-Sheet-/tree/master/0219-contains-duplicate-ii) |
 <!---LeetCode Topics End-->

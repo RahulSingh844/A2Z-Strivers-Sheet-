@@ -22,11 +22,13 @@ To improve problem-solving skills and prepare for coding interviews.
 ## Array
 |  |
 | ------- |
+| [0039-combination-sum](https://github.com/RahulSingh844/A2Z-Strivers-Sheet-/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/RahulSingh844/A2Z-Strivers-Sheet-/tree/master/0040-combination-sum-ii) |
 | [3842-toggle-light-bulbs](https://github.com/RahulSingh844/A2Z-Strivers-Sheet-/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
 |  |
 | ------- |
+| [0039-combination-sum](https://github.com/RahulSingh844/A2Z-Strivers-Sheet-/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/RahulSingh844/A2Z-Strivers-Sheet-/tree/master/0040-combination-sum-ii) |
 ## Math
 |  |

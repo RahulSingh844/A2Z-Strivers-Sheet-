@@ -24,6 +24,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | ------- |
 | [0039-combination-sum](https://github.com/RahulSingh844/A2Z-Strivers-Sheet-/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/RahulSingh844/A2Z-Strivers-Sheet-/tree/master/0040-combination-sum-ii) |
+| [0283-move-zeroes](https://github.com/RahulSingh844/A2Z-Strivers-Sheet-/tree/master/0283-move-zeroes) |
 | [3842-toggle-light-bulbs](https://github.com/RahulSingh844/A2Z-Strivers-Sheet-/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
 |  |
@@ -50,4 +51,8 @@ To improve problem-solving skills and prepare for coding interviews.
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/RahulSingh844/A2Z-Strivers-Sheet-/tree/master/3842-toggle-light-bulbs) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/RahulSingh844/A2Z-Strivers-Sheet-/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->

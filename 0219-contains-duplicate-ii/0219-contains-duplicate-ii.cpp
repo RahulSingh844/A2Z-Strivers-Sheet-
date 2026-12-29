@@ -5,7 +5,7 @@ public:
         unordered_set<int> set;
         for (int i = 0; i < n; i++) {
 
-            if (set.count(nums[i])) {
+            if (set.find(nums[i])!=set.end()) {
                 return true;
             } else
                 set.insert(nums[i]);
